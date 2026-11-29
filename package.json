@@ -31,5 +31,10 @@
     "markdownlint-cli2": "0.24.2",
     "pdfjs-dist": "6.5.438",
     "vite": "8.4.0"
+  },
+  "overrides": {
+    "eslint-plugin-vue": {
+      "@stylistic/eslint-plugin": "$@stylistic/eslint-plugin"
+    }
   }
 }
