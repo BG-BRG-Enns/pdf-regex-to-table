@@ -26,11 +26,11 @@
     "@stylistic/eslint-plugin": "6.1.0",
     "@vitejs/plugin-vue": "6.1.2",
     "eslint": "10.17.0",
-    "eslint-plugin-vue": "10.13.0",
-    "globals": "17.15.0",
+    "eslint-plugin-vue": "10.14.0",
+    "globals": "17.15.1",
     "markdownlint-cli2": "0.25.0",
     "pdfjs-dist": "6.5.438",
-    "vite": "8.4.4"
+    "vite": "8.4.5"
   },
   "overrides": {
     "eslint-plugin-vue": {
